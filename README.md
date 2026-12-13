@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> **This repository has moved to [paulnoakes/d365fo-erd](https://github.com/paulnoakes/d365fo-erd).**
+> Version 2 is a standard Visual Studio extension with its own ER diagram window. Download it from the [releases page](https://github.com/paulnoakes/d365fo-erd/releases). This repository is no longer updated.
+
 # d365fo-entity-schema
 This is a Visual Studio extension to generate an [entity relation schema](https://waywo.co.uk/2021/12/20/entity-relationship-diagrams/) for Microsoft Dynamics 365 Finance and Operations (D365FO) using Database Markup Language ([DBML](https://www.dbml.org/home/))
 
